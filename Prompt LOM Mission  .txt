@@ -1,0 +1,37 @@
+Prompt LOM Mission : 
+
+Dans la page LOM Mission, je veux intégrer une macro content layout afin de pouvoir dynamiser les indicateurs, tableaux présents dans la page. La page se présente de la façon suivante. On utilise la macro Aura tab. Je veux les même onglets intégrés dans la macro content layout. 
+General Information
+	• Launch Manifest
+	• Launcher Constitution File
+	• SMIS
+	• Launch Organisation
+	• Motors Tests Results
+
+
+Dans la page Launch Manifest je veux que tu me fasses un tableau qui intègres les informations suivantes : 
+Vol Ariane	Launcher number	Official schedule with customer	Target Datapack FMAR 	End of MP activities 
+
+Je veux avoir la possibilité de rajouter ou non des lignes et rajouter les informations dedans sans modifier la page confluence. Dans ces données je vais y intégrer des dates dans les cases avec des commentaires. Prend les dates de chaque case et propose moi la possibilité d'avoir une vue type planning. 
+
+Ensuite dans launcher constution file, on historise des fichiers pdf et on y affiche un tableau en png. Je veux que tu prévois un espace pour upload la nouvelle version du pdf et la nouvelle version du LCF en png. 
+
+Ensuite dans l'onglet SMIS, on y affiche un tableau avec les données suivantes : 
+Milestones	Request	SMIS	Assessment sheet	statut assessment sheet
+	SMIS.V1
+
+Je veux les memes fonctions que pour le tableau du dessus. Dans ce tableau dans les cases il peut y avoir plusieurs dates avec un numéro de Rx avant dans la colonne SMIS et aussi une reference de notre PLM. Pareil dans assessment sheet et status assessment sheet. Je veux avoir la possibilité d'avoir la vue planning dans laquelle pour une milestone donnée, on puisse voir la R0, la R1 qui sont dans la meme case de la colonne SMIS. Pareil pour les assessment sheet.
+
+Dans l'onglet Launch organisation, on y affiche un tableau classique pour chaque projet de l'organisation correspondante. Voici les colonnes dans lequelles je rentre les noms des personnes en question : | Mission Manager - MM (Update 10 juil. 2026) | Mission Manager - MM - Back Up | Launch System Manager - LSIM | Launch System Technical Officer - LSTO | Mission Coordinator (Update 28 mai 2026) | LSQR (Update 2 juin 2026) | Quality Manager | ULPRO Mission prep resp (Update 6 juil. 2026) | LaS Qualification Synthesis | LaS Qualification support to Exploitation | LaSCONF | IFA AE |
+ Je veux aussi avoir la possibilité de modifier les informations de la page pour y rajouter des lignes et des informations. Je veux aussi que tu me fasses une vue didactique, visuelle de cet "OBS" pour chaque projet. 
+
+Enfin motor tests results est une macrro content layout qui fonctionne comme avec cet HTML et ce Jvscript, je veux qu'il soit fusionné à la macro que je te demande de réaliser.
+"
+<!-- Planning essais moteurs Vinci / Vulcain - bloc HTML de la content layout macro
+     planning-moteurs.js en piece jointe de la page (autre page : data-js-page="ID_PAGE")
+     Donnees saisies dans l'onglet Saisie, stockees dans planning-moteurs-data.json (piece jointe creee au 1er enregistrement)
+     data-data-page="ID_PAGE" pour stocker les donnees sur une autre page ; data-tab="saisie" pour ouvrir sur la saisie -->
+<div id="mm-planning-moteurs" data-js="planning-moteurs.js" data-js-page="" data-data-page="" data-tab="planning" style="width:100%;min-height:160px;">Chargement du planning...</div>
+<img src="data:,x" alt="" style="display:none" onerror="(function(){var r=document.getElementById('mm-planning-moteurs');if(!r||r.getAttribute('data-boot'))return;r.setAttribute('data-boot','1');var f=r.getAttribute('data-js');function m(n){var e=document.querySelector('meta[name=ajs-'+n+']');return e?e.content:''}var p=r.getAttribute('data-js-page')||m('page-id'),c=m('context-path');function err(x){r.style.cssText='font:13px Segoe UI,Arial,sans-serif;color:#9B1C26;background:#FDEEEF;border-left:3px solid #E63946;padding:8px 12px';r.textContent='Erreur de chargement de '+f+' : '+x+' - verifie que le fichier est bien en piece jointe de la page.'}function run(t){var s=document.createElement('script');s.text=t;document.body.appendChild(s)}if(!p){var s=document.createElement('script');s.src=f;s.onerror=function(){err('fichier introuvable')};document.body.appendChild(s);return}fetch(c+'/download/attachments/'+p+'/'+encodeURIComponent(f)+'?t='+Date.now(),{credentials:'same-origin',cache:'no-store'}).then(function(x){if(!x.ok)throw new Error('HTTP '+x.status);return x.text()}).then(run).catch(function(e){err(e.message)})})()">
+"
+ 
